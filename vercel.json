@@ -1,8 +1,9 @@
 {
-  "rewrites": [
+  "redirects": [
     {
-      "source": "/(.*)",
-      "destination": "/mantenimiento.html"
+      "source": "/((?!mantenimiento\\.html).*)",
+      "destination": "/mantenimiento.html",
+      "statusCode": 307
     }
   ]
 }
